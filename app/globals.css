@@ -657,6 +657,7 @@ a {
   border: 1px solid var(--input-border);
   border-radius: 14px;
   padding: 12px 12px;
+  font-size: 16px;
   color: var(--text);
   outline: none;
   box-shadow: var(--input-shadow);
